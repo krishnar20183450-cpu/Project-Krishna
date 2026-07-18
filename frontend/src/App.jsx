@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const API_URL = "http://127.0.0.1:8000/api/health";
+const API_URL = "https://project-krishna.onrender.com/api/health";
 
 export default function App() {
   const [connection, setConnection] = useState("Checking your local connection…");
